@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevMastery EDU</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>  
+    <header>
+        <section class="navbar">
+            <article class="logo">
+                <article>
+                    <p>DevMastery</p>
+                    <p id="edu">EDU</p>
+                </article>
+            </article>
+
+            <nav class="nav-config">
+                <ul id="ul-nav">
+                    <li><a href="#planejamento-agil">PLANEJAMENTO</a></li>
+                    <li><a href="#engenharia-extrema">ANALISE</a></li>
+                    <li><a href="#BDD">DESING</a></li>
+                    <li><a href="#TDD">IMPLEMENTAÇAO</a></li>
+                    <li><a href="#blocoDuvidas">FAQ</a></li>
+                    <li><a href="#faq">CONTATO</a></li>    
+                    <div>
+                        <img id="user-foto" name= "User-foto " src="imagens/avatar-usuario-branco.png" alt= "foto de usuario">
+                        <aside id="user-menu" popover>
+                            <h2>Bem-vindo a DevMastery</h2>
+                            <p>Entre para salvar seu progresso e acessar seus projetos.</p>
+                            <div>
+                                <button>Entrar</button>
+                                <button id="criar-conta">Criar conta</button>
+                            </div>
+                        </aside>
+                        <button popovertarget="user-menu" class="botao-popover">⌄</button>
+                    </div>
+             </nav>
+        </section>   
+         <section class="capa">
+                   <h1>
+                       <span id="h1-1">O Fluxo do</span>
+                       <span id="h1-2">Desenvolvimento</span>
+                       <span id="h1-3">Moderno</span>
+                   </h1>
+                    <img src="imagens/notebook_preto_laranja.png" alt="terminal de fundo header">
+                 <section id="blocos">
+                     <aside id="bloco1">
+                            <article class="textos">
+                                <h4>Dominando Z-index</h4>
+                                <p>Aprenda o poder do <br>posicionamento e <br>empilhamento de elementos</p>
+                            </article>
+                        </aside>
+
+                       <aside id="bloco2">
+                            <article class="textos">
+                                <h4>Camada inferior</h4>
+                                <p>Este elemento esta na camada mais baixa</p>
+                                <span>[ z-index: 0 ]</span>
+                            </article>
+                        </aside>
+                 </section>       
+        </section>
+    </header>   
+    <main >
+        <aside class="navegacao">
+                <h2>// NAVEGAÇÃO</h2>
+                <ul >
+                    <li><a href="#planejamento-agil">Scrum</a></li>
+                    <li><a href="#engenharia-extrema">Extreme Programming</a></li>
+                    <li><a href="#BDD">BDD</a></li>
+                    <li><a href="#TDD">TDD</a></li>
+                </ul>
+
+                <h2>// AÇÃO</h2>
+                <button popovertarget="quiz" popovertargetaction="show" id="quiz-button">COMECAR QUIZ</button>
+                <section popover="manual" id="quiz">
+                    <button popovertarget="quiz" popovertargetaction="hidden">FECHAR</button>
+                </section>
+        </aside>
+
+        <div id="linha">
+            <hr>
+                <span class="numeros" id="n1">1</span>
+                <span class="numeros" id="n2">2</span>
+                <span class="numeros" id="n3">3</span>
+                <span class="numeros" id="n4">4</span>
+                <span class="numeros" id="n5">5</span>
+                <span class="numeros" id="n6">6</span>
+                <span class="numeros" id="n7">7</span>
+        </div>
+
+        <section class="textosprincipais">
+            <section class="blocos-main" id="planejamento-agil">
+                <h2> <span class="detalhe-titulo">01 /</span>Planejamento Agil (Scrum)</h2>
+                <p>O Scrum é um framework ágil iterativo e incremental para o gerenciamento de projetos e desenvolvimento de produtos. Ele foca na entrega de valor constante através de ciclos curtos de trabalho (Sprints), promovendo a adaptação e a colaboração contínua da equipe.</p>
+                <aside class="descricao-box">
+                    <div class="box">
+                        <img src="imagens/icone_backlog_laranja.png" alt="icon product backlog">
+                        <article class="textos-box">
+                            <h3>Product Backlog</h3>
+                            <p>A lista priorizada de tudo que pode ser necessário no produto.</p>
+                        </article>
+                    </div>
+                    <div class="box">
+                        <img src="imagens/icone_sprint_laranja.png" alt="icon spring">
+                        <article class="textos-box">
+                            <h3>Sprint</h3>
+                            <p>Ciclo de trabalho focado em entregar um incremento “Pronto”.</p>
+                        </article>
+                    </div>
+                    <div class="box">
+                        <img src="imagens/icone_daily_laranja.png" alt="icon daily scrum">
+                        <article class="textos-box">
+                            <h3>Daily Scrum</h3>
+                            <p>Inspeção diária de 15 min para sincronizar atividades.</p>
+                        </article>
+                    </div>
+                </aside>
+            </section>
+
+            <section class="blocos-main" id="engenharia-extrema">
+                <section>
+                    <h2> <span class="detalhe-titulo">02 /</span>Engenharia Extrema (XP)</h2>
+                    <article class="conteudo-xp">
+                        <p>O Extreme Programming (XP) é uma metodologia ágil focada em melhorar a qualidade do software e a capacidade de resposta a requisitos em mudança. Ele enfatiza a excelência técnica com práticas como programação em par, desenvolvimento guiado por testes (TDD) e integração contínua. Enquanto o Scrum gerencia o processo, o XP foca em como o código é escrito. Ele prega que o custo de mudança no software não precisa aumentar drasticamente com o tempo se aplicarmos práticas contínuas de excelência técnica.</p>
+                        <img src="imagens/xp_programacao_em_par.png" alt="troca de xp">
+                    </article>
+
+                    <article>
+                        <ul>
+                            <li><img class="icon-Confirmacao" src="imagens/icone-confirmacao.png" alt="icone de confirmaçao">Programação em Par</li>
+                            <li><img class="icon-Confirmacao" src="imagens/icone-confirmacao.png" alt="icone de confirmaçao">Testes Automatizados</li>
+                            <li><img class="icon-Confirmacao" src="imagens/icone-confirmacao.png" alt="icone de confirmaçao">Integração Continua</li>
+                            <li><img class="icon-Confirmacao" src="imagens/icone-confirmacao.png" alt="icone de confirmaçao">Refatoração</li>
+                            <li><img class="icon-Confirmacao" src="imagens/icone-confirmacao.png" alt="icone de confirmaçao">Simplicidade</li>
+                            <li><img class="icon-Confirmacao" src="imagens/icone-confirmacao.png" alt="icone de confirmaçao">Feedback Continuo</li>
+                        </ul>
+                    </article>
+                </section>
+            </section>
+            
+            <section class="blocos-main" id="BDD">
+                <h2><span class="detalhe-titulo">03 /</span>Behavior-Driven Development (BDD)</h2>
+                <p>O BDD (Desenvolvimento Guiado por Comportamento) é uma técnica ágil de desenvolvimento de software que encoraja a colaboração entre desenvolvedores, QA e pessoas não-técnicas (como negócios). Ele usa linguagem natural para descrever o comportamento esperado do sistema antes de ser desenvolvido.</p>
+                
+                <article class="descricao-bdd">
+                        <p><span class="detalhe-bdd">Dado</span> que o usuario esta autenticado</p>
+                        <p><span class="detalhe-bdd">Quando</span> ele acessa o painel principal</p>
+                        <p><span class="detalhe-bdd">Entao</span> ele deve ver o resumo das suas atividades</p>
+                </article>
+            </section>
+            
+            <section class="blocos-main" id="TDD">
+                <h2><span class="detalhe-titulo">04 /</span>Test-Driven Development (TDD)</h2>
+                <p>O TDD (Desenvolvimento Guiado por Testes) é uma prática de engenharia de software onde os testes automatizados são escritos antes do código de produção. O ciclo fundamental é: escrever um teste que falha, escrever o código mínimo para o teste passar, e então refatorar.</p>
+                
+                <section class="descricao-tdd">
+                    <article id="btdd1" class="blocos-tdd">
+                        <h1>Red</h1>
+                        <p>Escreva um teste <br>que falha.</p>
+                    </article>
+
+                    <img class="seta" src="imagens/seta.png" alt="seta">
+                    
+                    <article id="btdd2" class="blocos-tdd">
+                        <h1>Green</h1>
+                        <p>Escreva o codigo minimo para passar no teste.</p>
+                    </article>
+
+                    <img class="seta" src="imagens/seta.png" alt="seta">
+
+                    <article id="btdd3" class="blocos-tdd">
+                        <h1>Refactor</h1>
+                        <p>Melhore o codigo mantendo os testes passando.</p>
+                    </article>
+                </section>
+            </section>
+            
+            <section class="blocos-main" >
+                <h2><span class="detalhe-titulo">05 /</span>Métricas e Benefícios da Adoção</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Metrica</th>
+                            <th>Sem Metodologia</th>
+                            <th>Com Metodologia</th>
+                            <th>Melhoria</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Taxa de Entrega</td>
+                            <td>45%</td>
+                            <td>92%</td>
+                            <td class="melhoria">&uarr; 104%</td>
+                        </tr>
+
+                            <tr>
+                            <td>Defeitos em Produçao</td>
+                            <td>28%</td>
+                            <td>5%</td>
+                            <td class="melhoria">&darr; 82%</td>
+                        </tr>
+
+                        <tr>
+                            <td>Satisfaçao do Cliente</td>
+                            <td>65%</td>
+                            <td>96%</td>
+                            <td class="melhoria">&uarr; 48%</td>
+                        </tr>
+
+                        <tr>
+                            <td>Tempo de Resposta</td>
+                            <td>14 dias</td>
+                            <td>3 dias</td>
+                            <td class="melhoria">&darr; 79%</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+            <section class="blocos-main" id="blocoDuvidas" >
+                <h2><span class="detalhe-titulo">06 /</span>Dúvidas Frequentes </h2>
+                    <article>
+                        <article id="adicional">
+                            <details>
+                                <summary>Qual a diferenca entre Scrum e XP?</summary>
+                            </details>
+                            <details>
+                                <summary>Posso usar BDD sem TDD?</summary>
+                            </details>
+                            <details>
+                                <summary>Por que TDD melhora a qualidade</summary>
+                            </details>
+                            <details>
+                                <summary>Essas metodologias funcionam juntas?</summary>
+                            </details>
+                            <details>
+                                <summary>Por onde começar?</summary>
+                            </details>
+                        </article>
+                        <img src="imagens/interrogracao.png" alt="imagem questionamento">
+                    </article>
+            </section>
+
+            <section class="blocos-main" id="faq">
+                <article>
+                    <img src="imagens/carta-laranja.png" alt="carta para representar envio de mensagem">
+                    <div>
+                        <h2>Tem alguma duvida ou sugestao?</h2>
+                        <p>Nossa equipe esta pronta para ajudar voce a evoluir na sua jornada de aprendizado.</p>
+                    </div>
+                </article>
+
+                <form action="contato">
+                    <div id="informacoes-principais">
+                        <div id="nome-email">
+                            <div>
+                                <label for="nome"></label>
+                                <input type="text" name="nome" id="nome" placeholder="Nome Completo">
+                            </div>
+                            <div>
+                                <label for="email"></label>
+                                <input type="email" name="email" id="email" placeholder="E-mail Profissional">
+                            </div>
+                        </div>
+
+                        <div id="assuntos">
+                            <div>
+                                <select name="assunto" id="assunto" required>
+                                    <option value="" disabled selected>Assunto</option>
+                                    <option value="tdd">TDD</option>
+                                    <option value="bdd">BDD</option>
+                                    <option value="duvidas">DUVIDAS</option>
+                                </select>
+                            </div>
+                                <div>
+                                <select name="adicional-assunto" id="adicional-assunto" required>
+                                    <option value="" disabled selected></option>
+                                    <option value="">..</option>
+                                    <option value="">..</option>
+                                    <option value="">..</option>
+                                </select>
+                            </div>
+                        </div>
+                        <textarea name="mensagem" id="mensagem" placeholder="Mensagem"></textarea>
+                        <div id="nivel-profissional">
+                            <h3>Nivel profissional:</h3>
+                            <div>
+                                <div>
+                                    <input type="radio" name="nivel" id="iniciante">
+                                    <label for="iniciante">Iniciante</label>
+                                </div>
+                                
+                                <div>
+                                    <input type="radio" name="nivel" id="intermediario" >
+                                    <label for="">Intermediario</label>
+                                </div>
+                                
+                                <div>
+                                    <input type="radio" name="nivel" id="avançado" >
+                                    <label for="">Avançado</label>
+                                </div>
+                            </div>
+                        </div>
+                        <div id="info">
+                            <input type="checkbox" name="receber-informaçoes" id="receber-informaçoes">
+                            <label for="receber-informaçoes">Quero receber e-mails</label>
+                        </div>
+                        <button>Enviar Mensagem</button>
+                    </div>
+                </form>
+
+            </section>
+
+            <section class="blocos-main" >
+                <section id="comecar-desafio">
+                    <div>
+                        <h2>Comece seu Desafio!</h2>
+                        <p>Teste seus conhecimentos sobre as metodologias modernas</p>
+                    </div>
+
+                     <button popovertarget="quiz" popovertargetaction="show" id="quiz-button">COMECAR QUIZ</button>
+                </section>
+            </section>
+        </section>
+    </main>  
+    <footer> 
+        <section class="footer-superior">
+            <article class="logo">
+                <article>
+                    <p>DevMastery</p>
+                    <p id="edu">EDU</p>
+                </article>
+                <p id="p-footer">Plataforma educacional para desenvolvedores que querem dominar as metodologias modernas de desenvolvimento de software.</p>
+                
+                <div id="icons-footer">
+                    <a target="_blank" href="https://github.com/Thiago-bap?tab=repositories"><img src="imagens/github.png" alt="Icone e link para o Github"></a>
+                    <a target="_blank" href="https://www.linkedin.com/in/thiago-baptista-ribeiro/"><img src="imagens/linkedin.png" alt="Icone e link para o linkedin"></a>
+                    <a target="_blank" href="https://discord.com/"><img src="imagens/discord.png" alt="Icone e link para o Discord"></a>
+                    <a target="_blank" href="https://www.youtube.com/"><img src="imagens/youtube.png" alt="Icone e link para o Youtube"></a>
+                </div>
+            
+            </article>
+            
+                   <section>
+               <article>
+                   <ul>
+                    <h2>Estudantes</h2>
+                        <li><a href="#">Cursos</a></li>
+                        <li><a href="#">Certificações</a></li>
+                        <li><a href="#">Portal do Aluno</a></li>
+                        <li><a href="#">Trilhas de Aprendizado</a></li>
+                   </ul>
+               </article>
+               <article>
+                   <ul>
+                    <h2>Recursos</h2>
+                    <li><a href="#">Documentação</a></li>
+                    <li><a href="#">Guias</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Tutoriais</a></li>
+                   </ul>
+               </article>
+               <article>
+                   <ul>
+                    <h2>Comunidade</h2>
+                    <li><a href="#">Fórum</a></li>
+                    <li><a href="#">Discord</a></li>
+                    <li><a href="#">Eventos</a></li>
+                    <li><a href="#">Contribua</a></li>
+                   </ul>
+               </article>
+                   </section>
+            
+                   <article id="newsletter">
+                <label for="newsletter">Newsletter</label>
+                <p>Receba conteudos e novidades exclusivas toda semana</p>
+                <input type="email" name="newsletter" id="newsletter" placeholder="Seu melhor e-mail">
+                <button>QUERO RECEBER E-MAIL</button>
+            </article>
+        </section>
+        <section class="footer-inferior">
+            <p>@ 2026 DevMastery EDU. Todos os direitos reservados</p>
+            <a href="#">politica de privacidade</a>
+            <a href="#">Termo de uso</a>
+        </section>
+    </footer>
+    </body>
+</html>
